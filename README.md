@@ -10,23 +10,23 @@ A responsive, full-stack furniture and home appliance rental web application bui
 ## Screenshots
 
 ### User Flow
-- **Home Page:** ![RentEase Home Page](https://github.com/dharsini1210-pixel/rentease/blob/main/frontend/Home%20Page.jpeg?raw=true)
-- **Products Page:** ![RentEase Products Page](https://github.com/dharsini1210-pixel/rentease/blob/main/frontend/Products%20Page.jpeg?raw=true)
-- **User Home Page:** ![RentEase User Home Page](https://github.com/dharsini1210-pixel/rentease/blob/main/frontend/User%20Home%20page.jpeg?raw=true)
-- **Shopping Cart:** ![RentEase Shopping Cart](https://github.com/dharsini1210-pixel/rentease/blob/main/frontend/Cart%20Page.jpeg?raw=true)
-- **Checkout Page:** ![RentEase Checkout Page](https://github.com/dharsini1210-pixel/rentease/blob/main/frontend/Checkout.jpeg?raw=true)
-- **Payment Integration (Razorpay 1):** ![RentEase Razorpay Payment 1](https://github.com/dharsini1210-pixel/rentease/blob/main/frontend/Razorpay%20page1.png?raw=true)
-- **Payment Integration (Razorpay 2):** ![RentEase Razorpay Payment 2](https://github.com/dharsini1210-pixel/rentease/blob/main/frontend/Razorpay%20Page%202.png?raw=true)
-- **User Invoice:** ![RentEase User Invoice](https://github.com/dharsini1210-pixel/rentease/blob/main/frontend/User%20Invoice.png?raw=true)
+- **Home Page:** ![RentEase Home Page](./Home%20Page.jpeg)
+- **Products Page:** ![RentEase Products Page](./Products%20Page.jpeg)
+- **User Home Page:** ![RentEase User Home Page](./User%20Home%20page.jpeg)
+- **Shopping Cart:** ![RentEase Shopping Cart](./Cart%20Page.jpeg)
+- **Checkout Page:** ![RentEase Checkout Page](./Checkout.jpeg)
+- **Payment Integration (Razorpay 1):** ![RentEase Razorpay Payment 1](./Razorpay%20page1.png)
+- **Payment Integration (Razorpay 2):** ![RentEase Razorpay Payment 2](./Razorpay%20Page%202.png)
+- **User Invoice:** ![RentEase User Invoice](./User%20Invoice.png)
 
 ### Admin Flow
-- **Admin Login:** ![RentEase Admin Login](https://github.com/dharsini1210-pixel/rentease/blob/main/frontend/Admin%20Login%20Page.jpeg?raw=true)
-- **Admin Dashboard:** ![RentEase Admin Dashboard](https://github.com/dharsini1210-pixel/rentease/blob/main/frontend/Admin%20Dashboard%20page.jpeg?raw=true)
-- **Admin Orders:** ![RentEase Admin Orders](https://github.com/dharsini1210-pixel/rentease/blob/main/frontend/Admin%20Orders.jpeg?raw=true)
-- **Admin Rental Management:** ![RentEase Admin Rental Management](https://github.com/dharsini1210-pixel/rentease/blob/main/frontend/Admin%20Rental%20Management.jpeg?raw=true)
-- **Admin Invoice:** ![RentEase Admin Invoice](https://github.com/dharsini1210-pixel/rentease/blob/main/frontend/Admin%20Invoice.png?raw=true)
-- **Product Management (Edit Product 1):** ![RentEase Edit Product 1](https://github.com/dharsini1210-pixel/rentease/blob/main/frontend/Edit%20Product%20page%201.jpeg?raw=true)
-- **Product Management (Edit Product 2):** ![RentEase Edit Product 2](https://github.com/dharsini1210-pixel/rentease/blob/main/frontend/Edit%20Product%202.jpeg?raw=true)
+- **Admin Login:** ![RentEase Admin Login](./Admin%20Login%20Page.jpeg)
+- **Admin Dashboard:** ![RentEase Admin Dashboard](./Admin%20Dashboard%20page.jpeg)
+- **Admin Orders:** ![RentEase Admin Orders](./Admin%20Orders.jpeg)
+- **Admin Rental Management:** ![RentEase Admin Rental Management](./Admin%20Rental%20Management.jpeg)
+- **Admin Invoice:** ![RentEase Admin Invoice](./Admin%20Invoice.png)
+- **Product Management (Edit Product 1):** ![RentEase Edit Product 1](./Edit%20Product%20page%201.jpeg)
+- **Product Management (Edit Product 2):** ![RentEase Edit Product 2](./Edit%20Product%202.jpeg)
 
 ## Features
 
